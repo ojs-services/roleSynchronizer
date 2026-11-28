@@ -1,0 +1,297 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-27T00:00:00+00:00\n"
+"Language: tr_TR\n"
+
+msgid "plugins.generic.roleSynchronizer.displayName"
+msgstr "Rol Senkronizasyon Eklentisi"
+
+msgid "plugins.generic.roleSynchronizer.description"
+msgstr "Bu sitedeki başka bir derginin kullanıcı rollerini bu dergiye kopyalar. Yalnız site yöneticisi kullanabilir."
+
+msgid "plugins.generic.roleSynchronizer.tab.copy"
+msgstr "Rol kopyala"
+
+msgid "plugins.generic.roleSynchronizer.tab.history"
+msgstr "Geçmiş"
+
+msgid "plugins.generic.roleSynchronizer.settings.description"
+msgstr "Seçtiğiniz rollerdeki kullanıcıları başka bir dergiden bu dergiye kopyalayın. Hiçbir şey yazılmadan önce nelerin ekleneceğini görürsünüz. Var olan roller hiçbir zaman değiştirilmez ve silinmez."
+
+msgid "plugins.generic.roleSynchronizer.settings.currentJournal"
+msgstr "Bu dergi (roller buraya eklenir)"
+
+msgid "plugins.generic.roleSynchronizer.settings.noSourceJournals"
+msgstr "Bu sitede rol kopyalanabilecek başka bir dergi yok."
+
+msgid "plugins.generic.roleSynchronizer.settings.selectSource"
+msgstr "Kaynak dergi"
+
+msgid "plugins.generic.roleSynchronizer.settings.chooseJournal"
+msgstr "Dergi seçin..."
+
+msgid "plugins.generic.roleSynchronizer.settings.selectRoles"
+msgstr "Kopyalanacak roller"
+
+msgid "plugins.generic.roleSynchronizer.settings.noBasicRoles"
+msgstr "Bu dergide Hakem, Yazar ya da Okur rolü için kullanıcı grubu yok."
+
+msgid "plugins.generic.roleSynchronizer.settings.advanced"
+msgstr "Gelişmiş"
+
+msgid "plugins.generic.roleSynchronizer.settings.advancedRolesWarning"
+msgstr "Editör rolleri bu derginin gönderilerine ve ayarlarına erişim verir. Yalnız aynı kişiler gerçekten iki dergide de çalışıyorsa kopyalayın."
+
+msgid "plugins.generic.roleSynchronizer.settings.managerTag"
+msgstr "dergide tam yetki"
+
+msgid "plugins.generic.roleSynchronizer.settings.firstGroup"
+msgstr "Bu dergide eşleşen kullanıcı grubu yoksa kullanıcıyı aynı rolün ilk grubuna ekle"
+
+msgid "plugins.generic.roleSynchronizer.settings.firstGroupHelp"
+msgstr "Kapalıyken: kaynak dergide olup burada eşi olmayan kullanıcı grubu atlanır. Hangi grupların eşleştiğini önizleme gösterir."
+
+msgid "plugins.generic.roleSynchronizer.settings.includeDisabled"
+msgstr "Devre dışı bırakılmış kullanıcı hesaplarını da kopyala"
+
+msgid "plugins.generic.roleSynchronizer.settings.preview"
+msgstr "Önizle"
+
+msgid "plugins.generic.roleSynchronizer.settings.previewHelp"
+msgstr "Henüz hiçbir şey yazılmaz."
+
+msgid "plugins.generic.roleSynchronizer.preview.title"
+msgstr "Önizleme"
+
+msgid "plugins.generic.roleSynchronizer.preview.rules"
+msgstr "Var olan roller değiştirilmez ve silinmez. Kullanıcılara bildirim gönderilmez. Bu çalıştırmayı sonradan Geçmiş sekmesinden geri alabilirsiniz."
+
+msgid "plugins.generic.roleSynchronizer.preview.confirm"
+msgstr "Yukarıdaki listeyi inceledim; bu rollerin bu dergiye eklenmesini istiyorum."
+
+msgid "plugins.generic.roleSynchronizer.preview.managerWarning"
+msgstr "Dergi Yöneticisi rolünü kopyalıyorsunuz. Bu kullanıcılar bu dergide tam yetkili olacak: ayarlar, kullanıcılar ve bütün gönderiler."
+
+msgid "plugins.generic.roleSynchronizer.preview.managerConfirm"
+msgstr "Bu kullanıcıların bu derginin Dergi Yöneticisi olmasını istiyorum."
+
+msgid "plugins.generic.roleSynchronizer.preview.back"
+msgstr "Geri"
+
+msgid "plugins.generic.roleSynchronizer.preview.start"
+msgstr "Rolleri ekle"
+
+msgid "plugins.generic.roleSynchronizer.run.title"
+msgstr "Roller ekleniyor"
+
+msgid "plugins.generic.roleSynchronizer.run.new"
+msgstr "Yeni kopyalama"
+
+msgid "plugins.generic.roleSynchronizer.history.description"
+msgstr "Bu dergideki her çalıştırma burada kayıtlıdır. Geri alma yalnız o çalıştırmanın eklediği rolleri kaldırır; arada bir gönderiye ya da değerlendirmeye atanmış kullanıcının rolü kalır."
+
+msgid "plugins.generic.roleSynchronizer.error.noContext"
+msgstr "Bu araç yalnız bir derginin içinde kullanılabilir."
+
+msgid "plugins.generic.roleSynchronizer.error.notAuthorized"
+msgstr "Rol Senkronizasyon Eklentisini yalnız site yöneticisi kullanabilir."
+
+msgid "plugins.generic.roleSynchronizer.error.csrf"
+msgstr "İstek doğrulanamadı. Sayfayı yenileyip yeniden deneyin."
+
+msgid "plugins.generic.roleSynchronizer.error.noSource"
+msgstr "Kaynak dergiyi seçin."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidSource"
+msgstr "Kaynak dergi bulunamadı ya da bu derginin kendisi."
+
+msgid "plugins.generic.roleSynchronizer.error.noRoles"
+msgstr "En az bir rol seçin."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRoles"
+msgstr "Rollerden biri bu dergiye kopyalanamaz."
+
+msgid "plugins.generic.roleSynchronizer.error.notConfirmed"
+msgstr "Başlamadan önce önizlemeyi onaylayın."
+
+msgid "plugins.generic.roleSynchronizer.error.planChanged"
+msgstr "Önizlemeden bu yana kullanıcılar ya da kullanıcı grupları değişti. Yeniden önizleyin."
+
+msgid "plugins.generic.roleSynchronizer.error.nothingToAdd"
+msgstr "Eklenecek bir şey yok."
+
+msgid "plugins.generic.roleSynchronizer.error.locked"
+msgstr "Bu dergide başka bir çalıştırma sürüyor. Bitmesini bekleyin; yarıda kalan bir çalıştırma 15 dakika sonra Geçmiş sekmesinden sürdürülebilir ya da geri alınabilir."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRun"
+msgstr "Bu çalıştırma bu dergide bulunamadı ya da şu anki durumunda sürdürülemez ve geri alınamaz."
+
+msgid "plugins.generic.roleSynchronizer.error.failed"
+msgstr "İşlem tamamlanamadı. Ayrıntı için sunucunun hata günlüğüne bakın."
+
+msgid "plugins.generic.roleSynchronizer.error.runTooOld"
+msgstr "Bu çalıştırma 24 saatten uzun süre önce durdu ve artık sürdürülemez. Geri alabilir ya da yeni bir kopyalama başlatabilirsiniz."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRequest"
+msgstr "İstek anlaşılamadı. Sayfayı yenileyip yeniden deneyin."
+
+msgid "plugins.generic.roleSynchronizer.js.resultInvalid"
+msgstr "{$invalid} atama eklenmedi: kullanıcı ya da kullanıcı grubu arada kaldırılmış ya da devre dışı bırakılmış."
+
+msgid "plugins.generic.roleSynchronizer.role.unknown"
+msgstr "Bilinmeyen rol ({$id})"
+
+msgid "plugins.generic.roleSynchronizer.js.connection"
+msgstr "Sunucu beklenen yanıtı vermedi. Oturumunuzun süresi dolmuş olabilir; sayfayı yenileyip yeniden deneyin."
+
+msgid "plugins.generic.roleSynchronizer.js.noSource"
+msgstr "Kaynak dergiyi seçin."
+
+msgid "plugins.generic.roleSynchronizer.js.noRoles"
+msgstr "En az bir rol seçin."
+
+msgid "plugins.generic.roleSynchronizer.js.working"
+msgstr "Çalışıyor..."
+
+msgid "plugins.generic.roleSynchronizer.js.previewSummary"
+msgstr "{$users} kullanıcıya bu dergide {$assignments} yeni rol ataması eklenecek."
+
+msgid "plugins.generic.roleSynchronizer.js.previewNothing"
+msgstr "Eklenecek bir şey yok: seçilen rollerdeki kullanıcılar bu rollere bu dergide zaten sahip ya da eşleşen kullanıcı grubu yok."
+
+msgid "plugins.generic.roleSynchronizer.js.previewShown"
+msgstr "{$total} atamanın {$shown} tanesi gösteriliyor."
+
+msgid "plugins.generic.roleSynchronizer.js.showMore"
+msgstr "Daha fazla göster"
+
+msgid "plugins.generic.roleSynchronizer.js.colInclude"
+msgstr "Kopyala"
+
+msgid "plugins.generic.roleSynchronizer.js.colSourceGroup"
+msgstr "Kaynak dergideki kullanıcı grubu"
+
+msgid "plugins.generic.roleSynchronizer.js.colRole"
+msgstr "Rol"
+
+msgid "plugins.generic.roleSynchronizer.js.colTargetGroup"
+msgstr "Bu dergideki kullanıcı grubu"
+
+msgid "plugins.generic.roleSynchronizer.js.colInSource"
+msgstr "Kaynaktaki kullanıcı"
+
+msgid "plugins.generic.roleSynchronizer.js.colToAdd"
+msgstr "Eklenecek"
+
+msgid "plugins.generic.roleSynchronizer.js.colName"
+msgstr "Ad"
+
+msgid "plugins.generic.roleSynchronizer.js.colUsername"
+msgstr "Kullanıcı adı"
+
+msgid "plugins.generic.roleSynchronizer.js.colGroup"
+msgstr "Eklenecek kullanıcı grubu"
+
+msgid "plugins.generic.roleSynchronizer.js.matchFirst"
+msgstr "{$group} (eşleşen grup yok; rolün ilk grubu)"
+
+msgid "plugins.generic.roleSynchronizer.js.matchNone"
+msgstr "Eşleşen grup yok: atlanır"
+
+msgid "plugins.generic.roleSynchronizer.js.progress"
+msgstr "{$total} atamanın {$done} tanesi tamamlandı..."
+
+msgid "plugins.generic.roleSynchronizer.js.resultDone"
+msgstr "Bitti. {$added} rol ataması eklendi; {$skipped} atama, kullanıcı role zaten sahip olduğu için atlandı."
+
+msgid "plugins.generic.roleSynchronizer.js.historyEmpty"
+msgstr "Bu dergide henüz çalıştırma yok."
+
+msgid "plugins.generic.roleSynchronizer.js.colDate"
+msgstr "Tarih"
+
+msgid "plugins.generic.roleSynchronizer.js.colBy"
+msgstr "Çalıştıran"
+
+msgid "plugins.generic.roleSynchronizer.js.colSource"
+msgstr "Kaynak dergi"
+
+msgid "plugins.generic.roleSynchronizer.js.colRoles"
+msgstr "Roller"
+
+msgid "plugins.generic.roleSynchronizer.js.colAdded"
+msgstr "Eklenen / planlanan"
+
+msgid "plugins.generic.roleSynchronizer.js.colStatus"
+msgstr "Durum"
+
+msgid "plugins.generic.roleSynchronizer.js.colActions"
+msgstr "İşlemler"
+
+msgid "plugins.generic.roleSynchronizer.js.statusRunning"
+msgstr "Sürüyor"
+
+msgid "plugins.generic.roleSynchronizer.js.statusInterrupted"
+msgstr "Yarıda kaldı"
+
+msgid "plugins.generic.roleSynchronizer.js.statusCompleted"
+msgstr "Tamamlandı"
+
+msgid "plugins.generic.roleSynchronizer.js.statusUndoing"
+msgstr "Geri alınıyor"
+
+msgid "plugins.generic.roleSynchronizer.js.statusUndone"
+msgstr "Geri alındı"
+
+msgid "plugins.generic.roleSynchronizer.js.statusPartlyUndone"
+msgstr "Kısmen geri alındı"
+
+msgid "plugins.generic.roleSynchronizer.js.undoneBy"
+msgstr "{$user}, {$date}"
+
+msgid "plugins.generic.roleSynchronizer.js.actionContinue"
+msgstr "Sürdür"
+
+msgid "plugins.generic.roleSynchronizer.js.actionUndo"
+msgstr "Geri al"
+
+msgid "plugins.generic.roleSynchronizer.js.undoSummary"
+msgstr "{$date} tarihli çalıştırma geri alınacak: bu dergiden {$removable} rol ataması kaldırılacak."
+
+msgid "plugins.generic.roleSynchronizer.js.undoKeptStage"
+msgstr "{$count} atama kalacak: kullanıcı bu rolle bir gönderiye atanmış."
+
+msgid "plugins.generic.roleSynchronizer.js.undoKeptReview"
+msgstr "{$count} atama kalacak: hakemin bu dergide değerlendirme ataması var."
+
+msgid "plugins.generic.roleSynchronizer.js.undoGone"
+msgstr "{$count} atama başkası tarafından zaten kaldırılmış."
+
+msgid "plugins.generic.roleSynchronizer.js.undoNothing"
+msgstr "Bu çalıştırmada şu anda kaldırılabilecek bir şey yok."
+
+msgid "plugins.generic.roleSynchronizer.js.undoConfirm"
+msgstr "Bu çalıştırmanın eklediği rollerin kaldırılmasını istiyorum."
+
+msgid "plugins.generic.roleSynchronizer.js.undoStart"
+msgstr "Bu çalıştırmayı geri al"
+
+msgid "plugins.generic.roleSynchronizer.js.undoCancel"
+msgstr "Vazgeç"
+
+msgid "plugins.generic.roleSynchronizer.js.undoProgress"
+msgstr "Geri alınıyor... Şimdiye kadar {$removed} atama kaldırıldı."
+
+msgid "plugins.generic.roleSynchronizer.js.undoDone"
+msgstr "Çalıştırma geri alındı: {$removed} rol ataması kaldırıldı."
+
+msgid "plugins.generic.roleSynchronizer.js.undoDoneKept"
+msgstr "Çalıştırma kısmen geri alındı: {$removed} rol ataması kaldırıldı, {$kept} atama kullanıcılar bu rolde kullanımda olduğu için yerinde bırakıldı."

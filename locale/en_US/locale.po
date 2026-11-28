@@ -1,0 +1,297 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-27T00:00:00+00:00\n"
+"Language: en_US\n"
+
+msgid "plugins.generic.roleSynchronizer.displayName"
+msgstr "Role Synchronizer Plugin"
+
+msgid "plugins.generic.roleSynchronizer.description"
+msgstr "Copies user roles from another journal of this site into this journal. Only a site administrator can use it."
+
+msgid "plugins.generic.roleSynchronizer.tab.copy"
+msgstr "Copy roles"
+
+msgid "plugins.generic.roleSynchronizer.tab.history"
+msgstr "History"
+
+msgid "plugins.generic.roleSynchronizer.settings.description"
+msgstr "Copy the users of selected roles from another journal into this journal. You see what will be added before anything is written. Existing roles are never changed or removed."
+
+msgid "plugins.generic.roleSynchronizer.settings.currentJournal"
+msgstr "This journal (roles are added here)"
+
+msgid "plugins.generic.roleSynchronizer.settings.noSourceJournals"
+msgstr "This site has no other journal to copy roles from."
+
+msgid "plugins.generic.roleSynchronizer.settings.selectSource"
+msgstr "Source journal"
+
+msgid "plugins.generic.roleSynchronizer.settings.chooseJournal"
+msgstr "Choose a journal..."
+
+msgid "plugins.generic.roleSynchronizer.settings.selectRoles"
+msgstr "Roles to copy"
+
+msgid "plugins.generic.roleSynchronizer.settings.noBasicRoles"
+msgstr "This journal has no user group for the Reviewer, Author or Reader role."
+
+msgid "plugins.generic.roleSynchronizer.settings.advanced"
+msgstr "Advanced"
+
+msgid "plugins.generic.roleSynchronizer.settings.advancedRolesWarning"
+msgstr "Editorial roles give access to submissions and settings of this journal. Copy them only if the same people really work for both journals."
+
+msgid "plugins.generic.roleSynchronizer.settings.managerTag"
+msgstr "full control of the journal"
+
+msgid "plugins.generic.roleSynchronizer.settings.firstGroup"
+msgstr "If this journal has no matching user group, add the user to the first group of the same role"
+
+msgid "plugins.generic.roleSynchronizer.settings.firstGroupHelp"
+msgstr "Off: a user group of the source journal that has no match here is skipped. The preview shows which groups match."
+
+msgid "plugins.generic.roleSynchronizer.settings.includeDisabled"
+msgstr "Also copy disabled user accounts"
+
+msgid "plugins.generic.roleSynchronizer.settings.preview"
+msgstr "Preview"
+
+msgid "plugins.generic.roleSynchronizer.settings.previewHelp"
+msgstr "Nothing is written yet."
+
+msgid "plugins.generic.roleSynchronizer.preview.title"
+msgstr "Preview"
+
+msgid "plugins.generic.roleSynchronizer.preview.rules"
+msgstr "Existing roles are not changed or removed. The users are not notified. You can take this run back later from the History tab."
+
+msgid "plugins.generic.roleSynchronizer.preview.confirm"
+msgstr "I have checked the list above and want to add these roles to this journal."
+
+msgid "plugins.generic.roleSynchronizer.preview.managerWarning"
+msgstr "You are copying the Journal Manager role. These users will have full control of this journal: its settings, its users and all its submissions."
+
+msgid "plugins.generic.roleSynchronizer.preview.managerConfirm"
+msgstr "I want to make these users Journal Managers of this journal."
+
+msgid "plugins.generic.roleSynchronizer.preview.back"
+msgstr "Back"
+
+msgid "plugins.generic.roleSynchronizer.preview.start"
+msgstr "Add the roles"
+
+msgid "plugins.generic.roleSynchronizer.run.title"
+msgstr "Adding the roles"
+
+msgid "plugins.generic.roleSynchronizer.run.new"
+msgstr "New copy"
+
+msgid "plugins.generic.roleSynchronizer.history.description"
+msgstr "Every run in this journal is recorded here. Undo removes only the roles that run added; a user who has been assigned to a submission or a review in the meantime keeps the role."
+
+msgid "plugins.generic.roleSynchronizer.error.noContext"
+msgstr "This tool can only be used inside a journal."
+
+msgid "plugins.generic.roleSynchronizer.error.notAuthorized"
+msgstr "Only a site administrator can use the Role Synchronizer."
+
+msgid "plugins.generic.roleSynchronizer.error.csrf"
+msgstr "The request could not be verified. Reload the page and try again."
+
+msgid "plugins.generic.roleSynchronizer.error.noSource"
+msgstr "Choose a source journal."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidSource"
+msgstr "The source journal was not found, or it is this journal."
+
+msgid "plugins.generic.roleSynchronizer.error.noRoles"
+msgstr "Choose at least one role."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRoles"
+msgstr "One of the roles cannot be copied into this journal."
+
+msgid "plugins.generic.roleSynchronizer.error.notConfirmed"
+msgstr "Confirm the preview before you start."
+
+msgid "plugins.generic.roleSynchronizer.error.planChanged"
+msgstr "The users or user groups have changed since the preview. Preview again."
+
+msgid "plugins.generic.roleSynchronizer.error.nothingToAdd"
+msgstr "There is nothing to add."
+
+msgid "plugins.generic.roleSynchronizer.error.locked"
+msgstr "Another run is at work in this journal. Wait until it has finished; a run that stopped can be continued or undone from the History tab after 15 minutes."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRun"
+msgstr "This run was not found in this journal, or it cannot be continued or undone in its present state."
+
+msgid "plugins.generic.roleSynchronizer.error.failed"
+msgstr "The operation could not be completed. See the server error log for details."
+
+msgid "plugins.generic.roleSynchronizer.error.runTooOld"
+msgstr "This run stopped more than 24 hours ago and can no longer be continued. You can undo it, or start a new copy."
+
+msgid "plugins.generic.roleSynchronizer.error.invalidRequest"
+msgstr "The request was not understood. Reload the page and try again."
+
+msgid "plugins.generic.roleSynchronizer.js.resultInvalid"
+msgstr "{$invalid} not added because the user or the user group was removed or disabled in the meantime."
+
+msgid "plugins.generic.roleSynchronizer.role.unknown"
+msgstr "Unknown role ({$id})"
+
+msgid "plugins.generic.roleSynchronizer.js.connection"
+msgstr "The server did not answer as expected. Your session may have expired; reload the page and try again."
+
+msgid "plugins.generic.roleSynchronizer.js.noSource"
+msgstr "Choose a source journal."
+
+msgid "plugins.generic.roleSynchronizer.js.noRoles"
+msgstr "Choose at least one role."
+
+msgid "plugins.generic.roleSynchronizer.js.working"
+msgstr "Working..."
+
+msgid "plugins.generic.roleSynchronizer.js.previewSummary"
+msgstr "{$users} user(s) will get {$assignments} new role assignment(s) in this journal."
+
+msgid "plugins.generic.roleSynchronizer.js.previewNothing"
+msgstr "Nothing to add: the users of the selected roles already have them in this journal, or no user group matches."
+
+msgid "plugins.generic.roleSynchronizer.js.previewShown"
+msgstr "Showing {$shown} of {$total} assignment(s)."
+
+msgid "plugins.generic.roleSynchronizer.js.showMore"
+msgstr "Show more"
+
+msgid "plugins.generic.roleSynchronizer.js.colInclude"
+msgstr "Copy"
+
+msgid "plugins.generic.roleSynchronizer.js.colSourceGroup"
+msgstr "User group in the source journal"
+
+msgid "plugins.generic.roleSynchronizer.js.colRole"
+msgstr "Role"
+
+msgid "plugins.generic.roleSynchronizer.js.colTargetGroup"
+msgstr "User group in this journal"
+
+msgid "plugins.generic.roleSynchronizer.js.colInSource"
+msgstr "Users in source"
+
+msgid "plugins.generic.roleSynchronizer.js.colToAdd"
+msgstr "To add"
+
+msgid "plugins.generic.roleSynchronizer.js.colName"
+msgstr "Name"
+
+msgid "plugins.generic.roleSynchronizer.js.colUsername"
+msgstr "Username"
+
+msgid "plugins.generic.roleSynchronizer.js.colGroup"
+msgstr "User group to add"
+
+msgid "plugins.generic.roleSynchronizer.js.matchFirst"
+msgstr "{$group} (no matching group; first group of the role)"
+
+msgid "plugins.generic.roleSynchronizer.js.matchNone"
+msgstr "No matching group: skipped"
+
+msgid "plugins.generic.roleSynchronizer.js.progress"
+msgstr "{$done} of {$total} done..."
+
+msgid "plugins.generic.roleSynchronizer.js.resultDone"
+msgstr "Finished. {$added} role assignment(s) added, {$skipped} skipped because the user already had the role."
+
+msgid "plugins.generic.roleSynchronizer.js.historyEmpty"
+msgstr "No runs in this journal yet."
+
+msgid "plugins.generic.roleSynchronizer.js.colDate"
+msgstr "Date"
+
+msgid "plugins.generic.roleSynchronizer.js.colBy"
+msgstr "Run by"
+
+msgid "plugins.generic.roleSynchronizer.js.colSource"
+msgstr "Source journal"
+
+msgid "plugins.generic.roleSynchronizer.js.colRoles"
+msgstr "Roles"
+
+msgid "plugins.generic.roleSynchronizer.js.colAdded"
+msgstr "Added / planned"
+
+msgid "plugins.generic.roleSynchronizer.js.colStatus"
+msgstr "Status"
+
+msgid "plugins.generic.roleSynchronizer.js.colActions"
+msgstr "Actions"
+
+msgid "plugins.generic.roleSynchronizer.js.statusRunning"
+msgstr "Running"
+
+msgid "plugins.generic.roleSynchronizer.js.statusInterrupted"
+msgstr "Stopped before the end"
+
+msgid "plugins.generic.roleSynchronizer.js.statusCompleted"
+msgstr "Completed"
+
+msgid "plugins.generic.roleSynchronizer.js.statusUndoing"
+msgstr "Being undone"
+
+msgid "plugins.generic.roleSynchronizer.js.statusUndone"
+msgstr "Undone"
+
+msgid "plugins.generic.roleSynchronizer.js.statusPartlyUndone"
+msgstr "Partly undone"
+
+msgid "plugins.generic.roleSynchronizer.js.undoneBy"
+msgstr "{$user}, {$date}"
+
+msgid "plugins.generic.roleSynchronizer.js.actionContinue"
+msgstr "Continue"
+
+msgid "plugins.generic.roleSynchronizer.js.actionUndo"
+msgstr "Undo"
+
+msgid "plugins.generic.roleSynchronizer.js.undoSummary"
+msgstr "Undo the run of {$date}: {$removable} role assignment(s) will be removed from this journal."
+
+msgid "plugins.generic.roleSynchronizer.js.undoKeptStage"
+msgstr "{$count} will stay: the user has been assigned to a submission in that role."
+
+msgid "plugins.generic.roleSynchronizer.js.undoKeptReview"
+msgstr "{$count} will stay: the reviewer has a review assignment in this journal."
+
+msgid "plugins.generic.roleSynchronizer.js.undoGone"
+msgstr "{$count} already removed by someone else."
+
+msgid "plugins.generic.roleSynchronizer.js.undoNothing"
+msgstr "This run has nothing that can be removed now."
+
+msgid "plugins.generic.roleSynchronizer.js.undoConfirm"
+msgstr "I want to remove the roles this run added."
+
+msgid "plugins.generic.roleSynchronizer.js.undoStart"
+msgstr "Undo this run"
+
+msgid "plugins.generic.roleSynchronizer.js.undoCancel"
+msgstr "Cancel"
+
+msgid "plugins.generic.roleSynchronizer.js.undoProgress"
+msgstr "Undoing... {$removed} removed so far."
+
+msgid "plugins.generic.roleSynchronizer.js.undoDone"
+msgstr "The run was undone: {$removed} role assignment(s) removed."
+
+msgid "plugins.generic.roleSynchronizer.js.undoDoneKept"
+msgstr "The run was partly undone: {$removed} role assignment(s) removed, {$kept} left in place because the users are in use in that role."

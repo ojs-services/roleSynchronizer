@@ -1,0 +1,8 @@
+.env
+*.log
+*.sql
+*.sqlite
+.DS_Store
+node_modules/
+vendor/
+tests/local.json
